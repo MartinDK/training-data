@@ -5,14 +5,14 @@
     "extended_data_note": "ACWR and baselines calculated from 28 days of data",
     "capability_metrics_note": "The 'capability' block in derived_metrics contains durability trend (aggregate decoupling 7d/28d), efficiency factor trend (aggregate EF 7d/28d), and TID comparison (7d vs 28d distribution drift). These measure HOW the athlete expresses fitness, not just load. Use these for coaching context alongside traditional load metrics. Durability and EF trend direction matters more than absolute values.",
     "quick_stats": {
-      "total_training_hours": 8.29,
-      "total_activities": 11,
-      "total_tss": 236
+      "total_training_hours": 7.78,
+      "total_activities": 10,
+      "total_tss": 224
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T03:37:35.981889+11:00",
+    "last_updated": "2026-12-20T02:42:12.986082+11:00",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.6.0"
@@ -28,8 +28,8 @@
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 8.29,
-    "total_activities": 11,
+    "total_duration_decimal_hours": 7.78,
+    "total_activities": 10,
     "by_activity_type": {
       "Run": {
         "duration_decimal_hours": 1.27,
@@ -38,9 +38,9 @@
         "distance_km": 12.4
       },
       "VirtualRide": {
-        "duration_decimal_hours": 1.85,
-        "count": 3,
-        "tss": 68,
+        "duration_decimal_hours": 1.34,
+        "count": 2,
+        "tss": 56,
         "distance_km": 0.0
       },
       "Walk": {
@@ -53,11 +53,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 34.39,
-      "atl": 33.37,
-      "tsb": 1.02,
-      "ramp_rate": -0.15,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ctl": 33.58,
+      "atl": 28.93,
+      "tsb": 4.65,
+      "ramp_rate": -0.14,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "eftp": 218.6,
@@ -93,8 +93,8 @@
       }
     },
     "current_metrics": {
-      "weight_kg": 91.169,
-      "resting_hr": 54,
+      "weight_kg": 92.739,
+      "resting_hr": 51,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null
@@ -102,48 +102,48 @@
   },
   "derived_metrics": {
     "recovery_index": null,
-    "hrv_baseline_7d": 32.7,
-    "rhr_baseline_7d": 53.9,
-    "hrv_baseline_28d": 31.2,
-    "rhr_baseline_28d": 54.3,
+    "hrv_baseline_7d": 33.0,
+    "rhr_baseline_7d": 53.3,
+    "hrv_baseline_28d": 31.5,
+    "rhr_baseline_28d": 54.1,
     "latest_hrv": null,
-    "latest_rhr": 54,
-    "acwr": 1.1,
+    "latest_rhr": null,
+    "acwr": 1.04,
     "acwr_interpretation": "optimal",
-    "monotony": 1.28,
-    "monotony_interpretation": "normal (primary sport 0.72, total 1.28 inflated by multi-sport)",
+    "monotony": 1.13,
+    "monotony_interpretation": "normal (primary sport 0.72, total 1.13 inflated by multi-sport)",
     "primary_sport": "walk",
     "primary_sport_monotony": 0.72,
     "primary_sport_tss_7d": 91.0,
     "effective_monotony": 0.72,
     "multi_sport_detected": true,
-    "strain": 302.0,
-    "stress_tolerance": 2.4,
+    "strain": 253.0,
+    "stress_tolerance": 2.2,
     "load_recovery_ratio": null,
-    "tss_7d_total": 236.0,
+    "tss_7d_total": 224.0,
     "tss_28d_total": 860.0,
     "zone_distribution_7d": {
-      "z1_hours": 6.2,
-      "z2_hours": 1.19,
+      "z1_hours": 5.7,
+      "z2_hours": 1.18,
       "z3_hours": 0.53,
       "z4_plus_hours": 0.18,
-      "total_hours": 8.1
+      "total_hours": 7.59
     },
-    "grey_zone_percentage": 6.6,
+    "grey_zone_percentage": 7.0,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 2.2,
+    "quality_intensity_percentage": 2.4,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
     "polarisation_index": 0.91,
     "polarisation_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 0,
     "hard_days_note": "Zone ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. Cumulative thresholds per Seiler/Foster \u2014 higher zones need less time to qualify as hard",
     "seiler_tid_7d": {
-      "z1_seconds": 26600,
+      "z1_seconds": 24758,
       "z2_seconds": 1922,
       "z3_seconds": 654,
-      "z1_pct": 91.2,
-      "z2_pct": 6.6,
-      "z3_pct": 2.2,
+      "z1_pct": 90.6,
+      "z2_pct": 7.0,
+      "z3_pct": 2.4,
       "polarization_index": null,
       "classification": "Pyramidal"
     },
@@ -193,7 +193,7 @@
       "efficiency_factor": {
         "mean_ef_7d": null,
         "mean_ef_28d": 1.12,
-        "qualifying_sessions_7d": 1,
+        "qualifying_sessions_7d": 0,
         "qualifying_sessions_28d": 3,
         "trend": null,
         "note": "Steady-state cycling sessions only (VI <= 1.05, VI > 0, >= 20min, power+HR data). Rising EF = improving aerobic efficiency. Compare like-for-like sessions only \u2014 EF varies with intensity. Trend compares 7d vs 28d mean (+/-0.03 = stable)."
@@ -208,27 +208,26 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.6,
+    "consistency_index": 0.4,
     "consistency_details": {
       "planned_days": 5,
-      "completed_days": 3,
-      "matched_days": 3,
+      "completed_days": 2,
+      "matched_days": 2,
       "planned_dates": [
-        "2026-12-13",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-20"
       ],
       "completed_dates": [
-        "2026-12-13",
         "2026-12-16",
         "2026-12-17"
       ]
     },
     "phase_detected": "Taper",
     "phase_triggers": [
-      "TSB 1.02 positive",
+      "TSB 4.65 positive",
       "CTL stable/declining"
     ],
     "seasonal_context": "Off-season / Transition",
@@ -252,11 +251,11 @@
     "p_max": 677,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T03:37:35.981080+11:00",
+    "calculation_timestamp": "2026-12-20T02:42:12.985228+11:00",
     "data_quality": {
       "hrv_data_points": 6,
-      "rhr_data_points": 7,
-      "activities_7d": 11,
+      "rhr_data_points": 6,
+      "activities_7d": 10,
       "activities_28d": 35,
       "planned_workouts_7d": 5,
       "ftp_history_days": {
@@ -727,76 +726,9 @@
           "z7_time": 0
         }
       }
-    },
-    {
-      "id": "activity_11",
-      "date": "2026-12-13T08:01:22",
-      "type": "VirtualRide",
-      "name": "Easy recovery trainer ride",
-      "duration_hours": 0.51,
-      "distance_km": 0.0,
-      "tss": 12,
-      "intensity_factor": 49.152542,
-      "avg_power": 116,
-      "normalized_power": 116,
-      "avg_hr": 114,
-      "max_hr": 123,
-      "avg_cadence": 94.538246,
-      "avg_speed": null,
-      "max_speed": null,
-      "avg_pace": null,
-      "avg_temp": null,
-      "weather": null,
-      "humidity": null,
-      "wind_speed": null,
-      "work_kj": 213.0,
-      "calories": 231,
-      "carbs_used": 41,
-      "carbs_ingested": null,
-      "variability_index": 1.0,
-      "decoupling": 1.2699695,
-      "efficiency_factor": 1.0175439,
-      "elevation_m": null,
-      "feel": null,
-      "rpe": null,
-      "zone_distribution": {
-        "hr_zones": {
-          "z1_time": 1803,
-          "z2_time": 39,
-          "z3_time": 0,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        },
-        "power_zones": {
-          "z1_time": 1803,
-          "z2_time": 39,
-          "z3_time": 0,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        }
-      }
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-12-13",
-      "weight_kg": 92.669,
-      "resting_hr": 54,
-      "hrv_rmssd": 34.0,
-      "hrv_sdnn": null,
-      "sleep_hours": 7.67,
-      "sleep_quality": 2,
-      "sleep_score": 82.0,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": 2,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
     {
       "date": "2026-12-14",
       "weight_kg": 91.93,
@@ -874,8 +806,23 @@
     },
     {
       "date": "2026-12-19",
+      "weight_kg": 92.739,
+      "resting_hr": 51,
+      "hrv_rmssd": 36.0,
+      "hrv_sdnn": null,
+      "sleep_hours": 6.97,
+      "sleep_quality": 2,
+      "sleep_score": 80.0,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null
+    },
+    {
+      "date": "2026-12-20",
       "weight_kg": null,
-      "resting_hr": 54,
+      "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
       "sleep_hours": null,
@@ -906,14 +853,32 @@
       "description": "- Run 120-140bpm 10m 75-87% LTHR intensity=warmup\n\n4x\n- Run 15s intensity=interval\n- Walk 1m15s intensity=recovery\n\n- Run 115-138bpm 9m 71-86% LTHR intensity=cooldown",
       "planned_tss": 13,
       "duration_hours": 0.0
+    },
+    {
+      "id": "event_3",
+      "date": "2026-12-23T00:00:00",
+      "name": "Planned Workout",
+      "type": "WORKOUT",
+      "description": "- Pedal 5m ramp 45-55% intensity=warmup\n\n- Pedal 20m 56% intensity=active\n\n- Pedal 5m ramp 52-42% intensity=cooldown",
+      "planned_tss": 14,
+      "duration_hours": 0.0
+    },
+    {
+      "id": "event_4",
+      "date": "2026-12-24T00:00:00",
+      "name": "Planned Workout",
+      "type": "WORKOUT",
+      "description": "- Pedal 10m ramp 45-70% intensity=warmup\n\n- Pedal 8m 92% intensity=active\n\n- Pedal 4m 50% intensity=recovery\n\n- Pedal 8m 92% intensity=active\n\n- Pedal 4m 50% intensity=recovery\n\n- Pedal 13m 64% intensity=active\n\n- Pedal 8m ramp 58-42% intensity=cooldown",
+      "planned_tss": 49,
+      "duration_hours": 0.0
     }
   ],
   "weekly_summary": {
-    "total_training_hours": 8.29,
-    "total_tss": 236,
-    "activities_count": 11,
-    "avg_hrv": 32.7,
-    "avg_resting_hr": 53.9
+    "total_training_hours": 7.78,
+    "total_tss": 224,
+    "activities_count": 10,
+    "avg_hrv": 33.0,
+    "avg_resting_hr": 53.3
   },
   "race_calendar": {
     "next_race": null,
